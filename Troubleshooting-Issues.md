@@ -31,8 +31,9 @@
 
 ---
 
-* [Still not working? How to get support and report issues](#still-not-working)
-
+- [Still not working?](#still-not-working)
+  - [Search the existing GitHub issues](#search-the-existing-github-issues)
+  - [Add a new GitHub issue if necessary](#add-a-new-github-issue-if-necessary)
   </td></tr>
 </table>
 

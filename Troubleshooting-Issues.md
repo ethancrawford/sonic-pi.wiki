@@ -140,7 +140,7 @@ The best way to get Sonic Pi working on your system is:
 4) Double click on the downloaded file to install it (and enter the Pi user's account password when prompted)
 5) Reboot your Raspberry Pi
 
-If your issue still isn't resolved, please create a bug report issue on our GitHub [issues page](https://github.com/sonic-pi-net/sonic-pi/issues).
+If your issue still isn't resolved, please create a bug report issue on our [GitHub issues page](https://github.com/sonic-pi-net/sonic-pi/issues).
 
 #### Linux: Trouble with JACK
 

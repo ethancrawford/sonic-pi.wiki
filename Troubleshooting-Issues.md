@@ -12,21 +12,21 @@
 
 - [Common issues and some solutions or workarounds](#common-issues-and-some-solutions-or-workarounds)
   - [When Sonic Pi doesn't start up properly](#when-sonic-pi-doesnt-start-up-properly)
-    - [All Platforms](#startup-all-platforms)
+    - [Startup Issues - All Platforms](#startup-issues-all-platforms)
       - [Ports unavailable](#ports-unavailable)
       - [Unable to create [path]/.sonic-pi due to permissions errors](#unable-to-create-pathsonic-pi-due-to-permissions-errors)
-    - [Raspberry Pi OS/Raspbian/Linux](#raspberry-pi-osraspbianlinux)
+    - [Startup Issues - Raspberry Pi OS/Raspbian/Linux](#startup-issues-raspberry-pi-osraspbianlinux)
       - [Raspberry Pi OS/Raspbian: Critical boot errors](#raspberry-pi-osraspbian-critical-boot-errors)
       - [Linux: Trouble with JACK](#linux-trouble-with-jack)
         - [Conflict with PulseAudio](#conflict-with-pulseaudio)
         - [Real-time mode](#real-time-mode)
-  - [When Sonic Pi starts up, but behaves unexpectedly during use](#when-sonic-pi-starts-up-but-behaves-unexpectedly-during-use)
-    - [All Platforms](#running-all-platforms)
+  - [When Sonic Pi starts up, but behaves unexpectedly while running](#when-sonic-pi-starts-up-but-behaves-unexpectedly-while-running)
+    - [Running Issues - All Platforms](#running-issues-all-platforms)
       - [No sound](#no-sound)
       - [Stuttering, slowing down or halting](#stuttering-slowing-down-or-halting)
       - [Unexpected errors](#unexpected-errors)
       - [Uncomfortable sounds when using samples, synths or FX](#uncomfortable-sounds-when-using-samples-synths-or-fx)
-    - [Linux](#linux)
+    - [Running Issues - Linux](#running-issues-linux)
       - [There is no sound with use_synth :piano](#there-is-no-sound-with-use_synth-piano)
 
 ---
@@ -69,8 +69,7 @@ If Sonic Pi has failed to start up, or has behaved unexpectedly in some way, som
 If you come across any other issues, and want to help others going through them, then feel free to edit this page and add them. :)
 
 ## When Sonic Pi doesn't start up properly
-
-### All Platforms
+### Startup Issues - All Platforms
 
 #### Ports unavailable
 
@@ -124,7 +123,7 @@ On **macOS, Linux or Raspbian/Raspberry Pi OS:**
    (Where this shows that the shell in use in this example is zsh).
   - Add a line to a special script file that will set the `SONIC_PI_HOME` environment variable for you. (The name of the file will vary depending on which shell you are using - on many systems this file is called `.bashrc` because the shell that the system is using is called bash. On macOS the script file might be called `.zshrc`). You can add the necessary line to the file by entering a command in the terminal that is similar to the following: `printf "\nSONIC_PI_HOME=\"path/to/folder\"" >> ~/.bashrc`. (Replace `path/to/folder` with a folder that your user can make files & folders in - the double `>`'s, and the `\`'s are important!! and replace `~/.bashrc` with `~/.zshrc` or whatever the equivalent file is for the shell that your system is using).
 
-### Raspberry Pi/Raspbian/Linux
+### Startup Issues - Raspberry Pi/Raspbian/Linux
 
 #### Raspberry Pi OS/Raspbian: Critical boot errors
 
@@ -163,9 +162,9 @@ Sonic Pi does not currently handle solving this conflict. Until such time as Son
 ##### Real-time mode
 Some Linux distributions do not automatically allow JACK to start up in real-time mode 'out of the box', which is required. If JACK has failed to start up successfully because of this, then it is necessary to allow real-time mode. Instructions for doing so are on the [Linux real-time config FAQ](https://jackaudio.org/faq/linux_rt_config.html).
 
-## When Sonic Pi starts up, but behaves unexpectedly during use
+## When Sonic Pi starts up, but behaves unexpectedly while running
 
-### All Patforms
+### Running Issues - All Platforms
 
 #### No sound
 In some cases, you may find that Sonic Pi starts up but produces no sound when code is run. One common reason for this is that you might  have switched sound output devices on your computer while Sonic Pi is running. Currently Sonic Pi is unable to automatically change which sound device it communicates with while it is running. As a workaround, you can choose the desired sound output device, either in your Operating System's sound settings or by setting it via Sonic Pi's audio settings config file, (see [the config examples](https://github.com/sonic-pi-net/sonic-pi/tree/main/app/config/user-examples)) _before_ launching Sonic Pi.
@@ -200,7 +199,7 @@ When playing samples or synths, or using FX, it is possible to change various op
 By default, Sonic Pi mostly prevents you from doing this, by ensuring that one of the settings in the Preferences panel/main menu, Audio > 'Safe mode', is turned on. This makes sure you are only allowed to enter 'reasonable' opt values. However, this setting may have been turned off. The solution is to make sure that 'Safe mode' is turned on.
 _Note that this automatic validation does not currently apply to custom (non-built-in) synths or FX_.
 
-### Linux
+### Running Issues - Linux
 
 #### There is no sound with use_synth :piano
 The SC3 plugins for SuperCollider may not be installed correctly on your system. See [BUILD-LINUX.md](https://github.com/sonic-pi-net/sonic-pi/blob/main/BUILD-LINUX.md). If your Linux distribution does not provide a prebuilt package of the SC3 plugins, you can build them from the [SC3 plugins source code](https://github.com/supercollider/sc3-plugins).

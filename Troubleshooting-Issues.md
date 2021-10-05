@@ -6,7 +6,7 @@
 
 - [Introduction](#introduction)
 - [First things to try](#first-things-to-try)
-- [Check the log files](#check-the-log-files)
+- [The log files](#the-log-files)
 
 ---
 

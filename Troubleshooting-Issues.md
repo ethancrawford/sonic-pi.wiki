@@ -123,7 +123,7 @@ On **macOS, Linux or Raspbian/Raspberry Pi OS:**
    (Where this shows that the shell in use in this example is zsh).
   - Add a line to a special script file that will set the `SONIC_PI_HOME` environment variable for you. (The name of the file will vary depending on which shell you are using - on many systems this file is called `.bashrc` because the shell that the system is using is called bash. On macOS the script file might be called `.zshrc`). You can add the necessary line to the file by entering a command in the terminal that is similar to the following: `printf "\nSONIC_PI_HOME=\"path/to/folder\"" >> ~/.bashrc`. (Replace `path/to/folder` with a folder that your user can make files & folders in - the double `>`'s, and the `\`'s are important!! and replace `~/.bashrc` with `~/.zshrc` or whatever the equivalent file is for the shell that your system is using).
 
-### Startup Issues - Raspberry Pi/Raspbian/Linux
+### Startup Issues - Raspberry Pi OS/Raspbian/Linux
 
 #### Raspberry Pi OS/Raspbian: Critical boot errors
 

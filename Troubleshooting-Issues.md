@@ -43,7 +43,7 @@ Sometimes, Sonic Pi may not work properly, or behave in unexpected ways.
 
 What follows is a guide to troubleshooting some of the most common issues that occur, (including some workarounds or possible solutions), and details of the best way to raise an issue if you still end up needing to ask for help or bring something to our attention.
 
-:warning: Note: We are currently working on the next version of Sonic Pi, to be released soon. Some of the information below is still specific to the unreleased development code of Sonic Pi - so if you are having issues with a stable released version of Sonic Pi, it's worth keeping this in mind. If you have any questions about or problems with this guide due to that, feel free to reach out to us in any of the places we gather as a [community](https://github.com/sonic-pi-net/sonic-pi/blob/dev/COMMUNITY.md). We'll be updating this guide when the new release is out.
+:warning: Note: We are currently working on the next version of Sonic Pi, to be released soon. There are some differences between the current and new versions of Sonic Pi that this guide does not currently fully take into account - so if you are having issues with a stable released version of Sonic Pi, it's worth keeping this in mind. If you have any questions about or problems with this guide due to that, feel free to reach out to us in any of the places we gather as a [community](https://github.com/sonic-pi-net/sonic-pi/blob/dev/COMMUNITY.md). We'll be updating this guide when the new release is out.
 
 # First things to try
 

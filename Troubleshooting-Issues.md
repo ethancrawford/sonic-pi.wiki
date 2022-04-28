@@ -128,11 +128,9 @@ On **macOS, Linux or Raspbian/Raspberry Pi OS:**
 
 #### Raspberry Pi OS/Raspbian: Critical boot errors
 
-The version of Sonic Pi (v3.1) that is bundled with the Raspberry Pi (and provided in the Raspberry Pi software repository) is outdated, was built outside of the core team's control, and is partially broken.
-
-The best way to get Sonic Pi working on your system is:
+The version of Sonic Pi (v3.2.2) that is bundled with the Raspberry Pi (and provided in the Raspberry Pi software repository) is a little outdated. If it doesn't work for you, or you wish to try a more up-to-date version, the best way to get Sonic Pi working on your system is:
 1) Make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi. (See https://www.raspberrypi.org/documentation/raspbian/updating.md for info about updating)
-2) Uninstall the built-in Sonic Pi v3.1
+2) Uninstall the built-in Sonic Pi
    ```bash
    sudo apt-get remove sonic-pi
    ```
@@ -142,9 +140,9 @@ The best way to get Sonic Pi working on your system is:
 
 If your issue still isn't resolved, please create a bug report issue on our [GitHub issues page](https://github.com/sonic-pi-net/sonic-pi/issues).
 
-#### Linux: Trouble with JACK
+#### Linux: Trouble with JACK or Pipewire
 
-On Linux systems, Sonic Pi depends on software such as [the Jack Audio Connection Kit](http://jackaudio.github.io) to run. If Sonic Pi doesn't start up successfully, things like JACK might not have been configured correctly or optimally. If the GUI complains that _"The Sonic Pi server could not be started!"_ or the message _"Loading previous buffer contents. Please wait..."_ does not disappear from your buffers after startup, a common reason is a problem with JACK.
+On Linux systems, Sonic Pi depends on audio servers such as [the Jack Audio Connection Kit](http://jackaudio.github.io) or [Pipewire](https://pipewire.org/) to run. If Sonic Pi doesn't start up successfully, your chosen audio server might not have been configured correctly or optimally. If the GUI complains that _"The Sonic Pi server could not be started!"_ or the message _"Loading previous buffer contents. Please wait..."_ does not disappear from your buffers after startup, a common reason is a problem with one of these tools.
 
 In order for JACK to work properly, the `jackd` audio daemon needs to be started in the background - if it isn't running already, the Sonic Pi server will start it for you. However, if this fails, Sonic Pi never finishes starting up.
 As a workaround, try this:
@@ -153,15 +151,11 @@ As a workaround, try this:
 * Start `jackd` manually using the `qjackctl` GUI
 * Once it has started, start `sonic-pi` again
 
-If `jackd` fails to start, there are several possible reasons:
-
-##### Conflict with PulseAudio
-Sometimes, there are conflicts between JACK and a separate piece of software called PulseAudio.
-This is often the case on systems where PulseAudio is the default sound server.
-Sonic Pi does not currently handle solving this conflict. Until such time as Sonic Pi handles this transparently when it starts up, it is recommended to read the [PulseAudio and JACK FAQ](https://jackaudio.org/faq/pulseaudio_and_jack.html) for various solutions.
-
 ##### Real-time mode
 Some Linux distributions do not automatically allow JACK to start up in real-time mode 'out of the box', which is required. If JACK has failed to start up successfully because of this, then it is necessary to allow real-time mode. Instructions for doing so are on the [Linux real-time config FAQ](https://jackaudio.org/faq/linux_rt_config.html).
+
+##### Missing Pipewire dependencies
+On some Linux distributions, (often Arch Linux and its derivatives such as Manjaro and Endeavor OS) when the active audio server is Pipewire, it has been necessary to install some extra software packages to get Sonic Pi working. This usually includes some version of JACK, as well as `jack-example-tools`.
 
 ## When Sonic Pi starts up, but behaves unexpectedly while running
 

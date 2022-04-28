@@ -129,7 +129,7 @@ On **macOS, Linux or Raspbian/Raspberry Pi OS:**
 #### Raspberry Pi OS/Raspbian: Critical boot errors
 
 The version of Sonic Pi (v3.2.2) that is bundled with the Raspberry Pi (and provided in the Raspberry Pi software repository) is a little outdated. If it doesn't work for you, or you wish to try a more up-to-date version, the best way to get Sonic Pi working on your system is:
-1) Make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi. (See hhttps://www.raspberrypi.com/documentation/computers/os.html#updating-and-upgrading-raspberry-pi-os for info about updating)
+1) Make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi. (See https://www.raspberrypi.com/documentation/computers/os.html#updating-and-upgrading-raspberry-pi-os for info about updating)
 2) Uninstall the built-in Sonic Pi
    ```bash
    sudo apt-get remove sonic-pi

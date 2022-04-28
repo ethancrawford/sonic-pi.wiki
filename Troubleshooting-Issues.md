@@ -43,6 +43,8 @@ Sometimes, Sonic Pi may not work properly, or behave in unexpected ways.
 
 What follows is a guide to troubleshooting some of the most common issues that occur, (including some workarounds or possible solutions), and details of the best way to raise an issue if you still end up needing to ask for help or bring something to our attention.
 
+:warning: Note: We are currently working on the next version of Sonic Pi, to be released soon. Some of the information below is still specific to the unreleased development code of Sonic Pi - so if you are having issues with a stable released version of Sonic Pi, it's worth keeping this in mind. If you have any questions about or problems with this guide due to that, feel free to reach out to us in any of the places we gather as a [community](https://github.com/sonic-pi-net/sonic-pi/blob/dev/COMMUNITY.md). We'll be updating this guide when the new release is out.
+
 # First things to try
 
 If you encounter an issue with Sonic Pi, it's always a good idea to try these things first:
@@ -162,7 +164,7 @@ On some Linux distributions, (often Arch Linux and its derivatives such as Manja
 ### Running Issues - All Platforms
 
 #### No sound
-In some cases, you may find that Sonic Pi starts up but produces no sound when code is run. One common reason for this is that you might  have switched sound output devices on your computer while Sonic Pi is running. Currently Sonic Pi is unable to automatically change which sound device it communicates with while it is running. As a workaround, you can choose the desired sound output device, either in your Operating System's sound settings or by setting it via Sonic Pi's audio settings config file, (see [the config examples](https://github.com/sonic-pi-net/sonic-pi/tree/main/app/config/user-examples)) _before_ launching Sonic Pi.
+In some cases, you may find that Sonic Pi starts up but produces no sound when code is run. One common reason for this is that you might  have switched sound output devices on your computer while Sonic Pi is running. Currently Sonic Pi is unable to automatically change which sound device it communicates with while it is running. As a workaround, you can choose the desired sound output device, either in your Operating System's sound settings or by setting it via Sonic Pi's audio settings config file, (see [the config examples](https://github.com/sonic-pi-net/sonic-pi/tree/dev/app/config/user-examples)) _before_ launching Sonic Pi.
 
 #### Stuttering, slowing down or halting
 This may happen if you are asking Sonic Pi to do certain things that your computer is unable to keep up with - for example:
@@ -197,7 +199,7 @@ _Note that this automatic validation does not currently apply to custom (non-bui
 ### Running Issues - Linux
 
 #### There is no sound with use_synth :piano
-The SC3 plugins for SuperCollider may not be installed correctly on your system. See [BUILD-LINUX.md](https://github.com/sonic-pi-net/sonic-pi/blob/main/BUILD-LINUX.md). If your Linux distribution does not provide a prebuilt package of the SC3 plugins, you can build them from the [SC3 plugins source code](https://github.com/supercollider/sc3-plugins).
+The SC3 plugins for SuperCollider may not be installed correctly on your system. See [BUILD-LINUX.md](https://github.com/sonic-pi-net/sonic-pi/blob/dev/BUILD-LINUX.md). If your Linux distribution does not provide a prebuilt package of the SC3 plugins, you can build them from the [SC3 plugins source code](https://github.com/supercollider/sc3-plugins).
 
 ---
 

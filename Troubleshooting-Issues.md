@@ -17,7 +17,7 @@
       - [Unable to create [path]/.sonic-pi due to permissions errors](#unable-to-create-pathsonic-pi-due-to-permissions-errors)
     - [Startup Issues - Raspberry Pi OS/Raspbian/Linux](#startup-issues---raspberry-pi-osraspbianlinux)
       - [Raspberry Pi OS/Raspbian: Critical boot errors](#raspberry-pi-osraspbian-critical-boot-errors)
-      - [Linux: Trouble with JACK](#linux-trouble-with-jack)
+      - [Linux: Trouble with JACK or Pipewire](#linux-trouble-with-jack-or-pipewire)
         - [Conflict with PulseAudio](#conflict-with-pulseaudio)
         - [Real-time mode](#real-time-mode)
   - [When Sonic Pi starts up, but behaves unexpectedly while running](#when-sonic-pi-starts-up-but-behaves-unexpectedly-while-running)

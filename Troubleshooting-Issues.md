@@ -28,7 +28,8 @@
       - [Uncomfortable sounds when using samples, synths or FX](#uncomfortable-sounds-when-using-samples-synths-or-fx)
     - [Running Issues - Linux](#running-issues---linux)
       - [There is no sound with use_synth :piano](#there-is-no-sound-with-use_synth-piano)
-
+  - [When compiling Sonic Pi from the source code fails](#when-compiling-sonic-pi-from-the-source-code-fails)
+    - [Low memory available](#low-memory-available)
 ---
 
 - [Still not working?](#still-not-working)
@@ -201,6 +202,14 @@ _Note that this automatic validation does not currently apply to custom (non-bui
 #### There is no sound with use_synth :piano
 The SC3 plugins for SuperCollider may not be installed correctly on your system. See [BUILD-LINUX.md](https://github.com/sonic-pi-net/sonic-pi/blob/dev/BUILD-LINUX.md). If your Linux distribution does not provide a prebuilt package of the SC3 plugins, you can build them from the [SC3 plugins source code](https://github.com/supercollider/sc3-plugins).
 
+## When compiling Sonic Pi from the source code fails
+
+### Low memory available
+If the device you are using to compile Sonic Pi does not have enough RAM available to complete the build process, it may stop with an error.
+This is typically more of a problem on devices such as the Raspberry Pi.
+
+Solutions include:
+- Creating (or increasing the size of) a swap file. Information such as [More Memory On Raspberry Pi](https://raspberrypi.stackexchange.com/questions/66913/more-memory-on-raspberry-pi) may help.
 ---
 
 # Still not working?

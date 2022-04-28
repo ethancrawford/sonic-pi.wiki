@@ -67,7 +67,7 @@ You can find the log files in one of two ways:
 # Common Issues and some solutions or workarounds
 If Sonic Pi has failed to start up, or has behaved unexpectedly in some way, sometimes there are still things that you can do to work around the problem, even if a more permanent solution doesn't yet exist.
 
-If you come across any other issues, and want to help others going through them, then feel free to edit this page and add them. :)
+If you come across any other issues, and want to help others going through them, then do let us know, and we can update this list. :)
 
 ## When Sonic Pi doesn't start up properly
 ### Startup Issues - All Platforms

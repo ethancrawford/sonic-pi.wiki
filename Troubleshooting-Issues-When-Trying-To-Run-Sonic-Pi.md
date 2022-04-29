@@ -13,6 +13,7 @@
 - [Common issues and some solutions or workarounds](#common-issues-and-some-solutions-or-workarounds)
   - [When Sonic Pi doesn't start up properly](#when-sonic-pi-doesnt-start-up-properly)
     - [Startup Issues - All Platforms](#startup-issues---all-platforms)
+      - [Audio device connection failure](#audio-device-connection-failure)
       - [Ports unavailable](#ports-unavailable)
       - [Unable to create [path]/.sonic-pi due to permissions errors](#unable-to-create-pathsonic-pi-due-to-permissions-errors)
     - [Startup Issues - Raspberry Pi OS/Raspbian/Linux](#startup-issues---raspberry-pi-osraspbianlinux)
@@ -73,7 +74,21 @@ If you come across any other issues, and want to help others going through them,
 
 ## When Sonic Pi doesn't start up properly
 ### Startup Issues - All Platforms
+#### Audio device connection failure
+First, a quick bit of background information. When Sonic Pi tries to start up, it tells its sound engine (a piece of software called scsynth) to connect to an audio device, so that it has somewhere to send all of your sounds. (By default, scsynth tries to connect to the audio device that your Operating System is currently using (ie, the current system audio device)).
+In some situations, when it tries to do this, it's unable to. This may be for a handful of reasons. Sometimes it's because scsynth is trying to talk to the audio device in a way it doesn't support; sometimes scsynth just doesn't know how to talk to the device at all. When this happens, there's usually helpful information in the `scsynth.log` log file.  You might see messages in there similar to this:
+```
+SC_PortAudioDriver: PortAudio failed at Pa_OpenStream with error: 'Device unavailable'
 
+could not initialize audio.
+```
+Solutions include:
+- Changing the way that Sonic Pi/scsynth tries to connect to an audio device. It's possible to tell Sonic Pi/scsynth to try to connect to an  audio device using different settings, or even try to connect to a different audio device altogether if you have more than one attached to your system. Here's how:
+  - Take a copy of the config file found in the Sonic Pi source code at `app/config/user-examples/audio-settings.toml` (online at [audio-settings.toml](https://github.com/sonic-pi-net/sonic-pi/blob/a2276bc5733ce610165569b62339e23f2c12e6e6/app/config/user-examples/audio-settings.toml)) and place it in your `.sonic-pi/config` folder (found in your user's home folder on your device, or if you use the `SONIC_PI_HOME` environment variable, wherever that points to).
+  - Read through the comments in the file and uncomment lines that have settings that you could change to fit your needs. For example:
+    - If the `scsynth.log` log file mentions something about an error with a sample rate, try uncommenting the line `# sound_card_sample_rate = 44100` and change it so that it sets the sample rate to what you need. 
+    - If the log file error is something about `Unanticipated host error`, this often means you might need to connect to a different audio device - try uncommenting the line `# sound_card_name = ""` and changing it so that the name matches part of a different audio device. The `scsynth.log` file prints out a list of all the audio devices it can find attached to your system, so you can pick another one and use that instead. For example: if the log file says you also have an ASIO device, you can try editing the setting to say `sound_card_name = "ASIO"`.
+  - Save your config change, and restart Sonic Pi. Hopefully the change will work!  
 #### Ports unavailable
 
 You may see messages in the logs that say things like `port: XXXX [Not Available]`, or `Port unavailable: XXXX`. It's possible that parts of Sonic Pi from a previous session did not shut down successfully last time, or some of the ports that Sonic Pi needs are being used by other processes/programs. (Note, this should be less of a problem with recent versions of Sonic Pi that attempt to pick ports that are not already in use. In recent versions of Sonic Pi, only port 4560 is hardcoded). Here are a couple of things you can try to work around this:

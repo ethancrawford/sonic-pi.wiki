@@ -24,11 +24,9 @@
 
 # Introduction
 
-Sometimes, Sonic Pi may not work properly, or behave in unexpected ways.
+Creating a working compiled app for one Operating System is one thing. Creating versions for _multiple_ Operating Systems is another - especially when you throw things into the mix like multiple underlying technologies and a multitude of Linux based Operating Systems that each do things differently! 
 
-What follows is a guide to troubleshooting some of the most common issues that occur, (including some workarounds or possible solutions), and details of the best way to raise an issue if you still end up needing to ask for help or bring something to our attention.
-
-:warning: Note: We are currently working on the next version of Sonic Pi, to be released soon. There are some differences between the existing and new versions of Sonic Pi that this guide does not currently fully take into account - so if you are having issues with a stable released version of Sonic Pi, it's worth keeping this in mind. If you have any questions about or problems with this guide due to that, feel free to reach out to us in any of the places we gather as a [community](https://github.com/sonic-pi-net/sonic-pi/blob/dev/COMMUNITY.md). We'll be updating this guide when the new release is out.
+This may mean that even though we try to provide working build scripts that you can use to compile Sonic Pi on your preferred Operating System, occasionally there might be situations where they don't work for you. What follows is a guide to troubleshooting some of the most common issues that occur, (including some workarounds or possible solutions), and details of the best way to raise an issue if you still end up needing to ask for help or bring something to our attention.
 
 # First things to try
 

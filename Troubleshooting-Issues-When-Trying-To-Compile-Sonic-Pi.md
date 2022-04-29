@@ -58,7 +58,7 @@ Don't worry! Here's some ways you can look for more clues, or ask for help:
 
 ## Search the existing GitHub issues
 Searching the [GitHub Issues page](https://github.com/sonic-pi-net/sonic-pi/issues) is useful if your problem is not covered by this guide. It's possible that someone has encountered the same problem that you have, or a similar one, that might give you some clues or answers.
-Most of the issues on that page about compiling Sonic Pi are tagged with the label 'developer experience', so it's also worth seeing if using that can narrow things down. 
+Most of the issues on that page that are about compiling Sonic Pi are tagged with the label 'developer experience', so it's also worth seeing if using that can narrow things down. 
 
 ### Add a new GitHub issue if necessary
 If there's nothing relevant in the common issues and solutions in this guide, _and you haven't found any existing issues on the [GitHub Issues page](https://github.com/sonic-pi-net/sonic-pi/issues) that match your specific errors or situation_, then it's fine to add a new one there. Keep in mind that 1) the smaller the list of issues the better, (so that it's easier for the developers to manage!) but also 2) it's helpful when _each issue's details are as unique as possible_ (so that we can see every kind of issue separately at a glance).

@@ -60,7 +60,7 @@ If you run:
 ```
 conda deactivate
 ```
-Before the build steps that should stop things breaking. Once Sonic Pi is built, you can use conda as normal after that.
+Before the build steps that should stop things breaking. Once Sonic Pi is built, you can use `conda` as normal after that.
 
 ---
 

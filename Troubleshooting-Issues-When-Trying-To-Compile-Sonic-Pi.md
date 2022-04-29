@@ -6,28 +6,12 @@
 
 - [Introduction](#introduction)
 - [First things to try](#first-things-to-try)
-- [The log files](#the-log-files)
 
 ---
 
 - [Common issues and some solutions or workarounds](#common-issues-and-some-solutions-or-workarounds)
-  - [When Sonic Pi doesn't start up properly](#when-sonic-pi-doesnt-start-up-properly)
-    - [Startup Issues - All Platforms](#startup-issues---all-platforms)
-      - [Ports unavailable](#ports-unavailable)
-      - [Unable to create [path]/.sonic-pi due to permissions errors](#unable-to-create-pathsonic-pi-due-to-permissions-errors)
-    - [Startup Issues - Raspberry Pi OS/Raspbian/Linux](#startup-issues---raspberry-pi-osraspbianlinux)
-      - [Raspberry Pi OS/Raspbian: Critical boot errors](#raspberry-pi-osraspbian-critical-boot-errors)
-      - [Linux: Trouble with JACK or Pipewire](#linux-trouble-with-jack-or-pipewire)
-        - [Real-time mode](#real-time-mode)
-        - [Missing Pipewire dependencies](#missing-pipewire-dependencies)
-  - [When Sonic Pi starts up, but behaves unexpectedly while running](#when-sonic-pi-starts-up-but-behaves-unexpectedly-while-running)
-    - [Running Issues - All Platforms](#running-issues---all-platforms)
-      - [No sound](#no-sound)
-      - [Stuttering, slowing down or halting](#stuttering-slowing-down-or-halting)
-      - [Unexpected errors](#unexpected-errors)
-      - [Uncomfortable sounds when using samples, synths or FX](#uncomfortable-sounds-when-using-samples-synths-or-fx)
-    - [Running Issues - Linux](#running-issues---linux)
-      - [There is no sound with use_synth :piano](#there-is-no-sound-with-use_synth-piano)
+  - [Low memory available](#low-memory-available)
+  - [Outdated software dependencies](#outdated-software-dependencies)
 
 ---
 

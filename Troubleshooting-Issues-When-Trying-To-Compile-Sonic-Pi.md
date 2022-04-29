@@ -12,6 +12,7 @@
   - [Low memory available](#low-memory-available)
   - [Outdated software dependencies](#outdated-software-dependencies)
   - [Interference from old build artifacts](#interference-from-old-build-artifacts)
+  - [Anaconda on macOS](#anaconda-on-macos)
 
 ---
 

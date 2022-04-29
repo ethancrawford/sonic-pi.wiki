@@ -57,10 +57,11 @@ Solutions include:
 Anaconda (a popular data science toolkit) installs a lot of extra programs, including one called macdeployqt which conflicts with the build process on macOS.
 
 If you run:
-
+```
 conda deactivate
-
+```
 Before the build steps that should stop things breaking. Once Sonic Pi is built, you can use conda as normal after that.
+
 ---
 
 # Still not working?

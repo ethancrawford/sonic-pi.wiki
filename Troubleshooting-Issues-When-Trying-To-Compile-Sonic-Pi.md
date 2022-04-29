@@ -12,6 +12,7 @@
 - [Common issues and some solutions or workarounds](#common-issues-and-some-solutions-or-workarounds)
   - [Low memory available](#low-memory-available)
   - [Outdated software dependencies](#outdated-software-dependencies)
+  - [Interference from old build artifacts](#interference-from-old-build-artifacts)
 
 ---
 
@@ -66,6 +67,12 @@ Sometimes the pace of software updates in various Operating Systems moves faster
 
 Solutions include:
 - Finding out which packages are missing by examining the messages in the unsuccessful build process, and what the dependencies _actually_ are. (Maybe they've just been renamed slightly). Then, updating Sonic Pi's build scripts or guides to change the required software dependencies.
+
+## Interference from old build artifacts
+If changes are made to the code that require compilation, but there are leftover build artifacts from a previous build attempt still hanging around that relate to the code you've just changed, the compiler might get confused, and the new build attempt may fail.
+
+Solutions include:
+- Deleting the old build artifacts by running one of the scripts we have that are designed to do this. (In the `app` folder of the Sonic Pi source code, we have `mac-clean.sh`, `linux-clean.sh`, `pi-clean.sh` and `win-clean.bat` to handle each of the major platforms). Once this is done, you can attempt to compile Sonic Pi again.
 ---
 
 # Still not working?

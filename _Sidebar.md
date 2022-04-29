@@ -3,7 +3,7 @@
 **Main Pages**
 * [Home](https://github.com/sonic-pi-net/sonic-pi/wiki)
 * [[Getting Started|Getting Started]]
-* [[Troubleshooting Issues|Troubleshooting Issues]]
+* [[Troubleshooting Issues When Trying To Run Sonic Pi|Troubleshooting Issues When Trying To Run Sonic Pi]]
 
 **Useful Resources**
 * [Tutorial](https://sonic-pi.net/tutorial.html)

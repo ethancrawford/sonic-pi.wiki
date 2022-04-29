@@ -51,6 +51,15 @@ If changes are made to the code that require compilation, but there are leftover
 
 Solutions include:
 - Deleting the old build artifacts by running one of the scripts we have that are designed to do this. (In the `app` folder of the Sonic Pi source code, we have `mac-clean.sh`, `linux-clean.sh`, `pi-clean.sh` and `win-clean.bat` to handle each of the major platforms). Once this is done, you can attempt to compile Sonic Pi again.
+
+## Anaconda on macOS
+Anaconda (a popular data science toolkit) installs a lot of extra programs, including one called macdeployqt which conflicts with the build process on macOS.
+
+If you run:
+
+conda deactivate
+
+Before the build steps that should stop things breaking. Once Sonic Pi is built, you can use conda as normal after that.
 ---
 
 # Still not working?

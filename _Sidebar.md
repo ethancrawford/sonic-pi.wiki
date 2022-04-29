@@ -4,6 +4,7 @@
 * [Home](https://github.com/sonic-pi-net/sonic-pi/wiki)
 * [[Getting Started|Getting Started]]
 * [[Troubleshooting Issues When Trying To Run Sonic Pi|Troubleshooting Issues When Trying To Run Sonic Pi]]
+* [[Troubleshooting Issues When Trying To Compile Sonic Pi|Troubleshooting Issues When Trying To Compile Sonic Pi]]
 
 **Useful Resources**
 * [Tutorial](https://sonic-pi.net/tutorial.html)

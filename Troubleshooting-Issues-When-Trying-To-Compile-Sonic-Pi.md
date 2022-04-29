@@ -5,7 +5,6 @@
   <tr><td>
 
 - [Introduction](#introduction)
-- [First things to try](#first-things-to-try)
 
 ---
 
@@ -27,25 +26,6 @@
 Creating a working compiled app for one Operating System is one thing. Creating versions for _multiple_ Operating Systems is another - especially when you throw things into the mix like multiple underlying technologies and a multitude of Linux based Operating Systems that each do things differently! 
 
 This may mean that even though we try to provide working build scripts that you can use to compile Sonic Pi on your preferred Operating System, occasionally there might be situations where they don't work for you. What follows is a guide to troubleshooting some of the most common issues that occur, (including some workarounds or possible solutions), and details of the best way to raise an issue if you still end up needing to ask for help or bring something to our attention.
-
-# First things to try
-
-If you encounter an issue with Sonic Pi, it's always a good idea to try these things first:
-1. Make sure you're using the latest version of Sonic Pi.
-
-   :information_source: You can find the current version in the bottom bar of the UI, or at the top of the GUI log file. See https://sonic-pi.net to find the latest version.
-
-2. Try restarting Sonic Pi and see if that resolves your issue.
-
-3. Try restarting your system and see if that resolves your issue.
-
-If those don't work, then see below for a few more things you can try - including a list of some common issues and suggestions that may help to solve them. Hopefully they'll help you resolve your issue. :)
-
-# The log files
-If you are seeing errors or experiencing unexpected behaviour when trying to use Sonic Pi, its log files may provide clues such as error messages that might indicate possible causes.
-You can find the log files in one of two ways:
-- If you are having an issue with an error when Sonic Pi tries to start up, then if it shows a pop up window with the startup error message, the button labelled 'Show Details...' reveals an error report containing these log file details.
-- Otherwise, these can be found usually in your home directory, (or the location set by the `SONIC_PI_HOME` environment variable) at `.sonic-pi/log`.
 
 ---
 
